@@ -1,11 +1,11 @@
 # Travel Booking Clone — White-Label Travel & Booking Marketplace Platform by Miracuves
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxbooking.mimeld.com)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxtravel.mimeld.com)
 [![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/travel-booking/)
-[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/travel-booking/#pricing)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/facts/)
+[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/travel-booking/#features)
+[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/travel-booking/#features)
 
-**MXBooking** is a production-ready, white-label Travel Booking clone: a complete travel & booking marketplace with traveler, supplier, and admin panels — delivered with **100% source code ownership** in **6 working days**.
+**mxtravel** is a production-ready, white-label Travel Booking clone: a complete travel & booking marketplace with traveler, supplier, and admin panels — delivered with **100% source code ownership** in **6 working days**.
 
 > ✈️ **See it running before you talk to anyone.** Live traveler app, agent dashboard, and admin console — demo credentials are printed on the [solution page](https://miracuves.com/travel-booking#demo). No sales call required.
 
@@ -16,7 +16,7 @@
 | Environment | URL | What you can test |
 |---|---|---|
 | 📱 Traveler App | [mas.mimeld.com](https://mas.mimeld.com) | Search, compare, book, manage itineraries |
-| 🌐 Web Booking | [mxbooking.mimeld.com](https://mxbooking.mimeld.com) | Full travel experience in the browser |
+| 🌐 Web Booking | [mxtravel.mimeld.com](https://mxtravel.mimeld.com) | Full travel experience in the browser |
 | 🏨 Agent Dashboard | [Solution page → Demo](https://miracuves.com/travel-booking#demo) | Inventory, bookings, pricing, customer support |
 | 🛠️ Admin Console | [Solution page → Demo](https://miracuves.com/travel-booking#demo) | Partners, categories, commissions, fraud, analytics |
 
@@ -71,7 +71,7 @@ flowchart LR
 - ✅ 60 days post-launch support + 12 months of free updates
 - ✅ Documentation & handover
 
-**Pricing:** from **$2,899**, transparent on the [solution page](https://miracuves.com/travel-booking/#pricing) — no "contact us for quote" games.
+**Pricing:** from **$2,899**, transparent on the [solution page](https://miracuves.com/travel-booking/#features) — no "contact us for quote" games.
 
 ## 🆚 Why Not Build From Scratch?
 
@@ -80,10 +80,12 @@ Custom travel platforms run $80k–$500k and 6–12 months. A proven white-label
 ## 📚 Resources
 
 - 📖 [Travel Booking Clone — Full Solution Page](https://miracuves.com/travel-booking) (features, pricing, demos, FAQ)
-- 💰 [How Much Does a Travel App Cost in 2026?](https://miracuves.com/travel-booking#pricing) pricing breakdown & what's included
-- 📝 [Best Travel Booking Clone Script in 2026](https://miracuves.com/travel-booking/blog/) features, pricing & launch guide
-- 🧠 [Multi-Modal Booking Is the New Travel Stack](https://miracuves.com/travel-booking/blog/) hotels + flights + experiences in one cart
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/travel-booking/facts/) every claim we make, verified
+- 💰 [How Much Does a Travel App Cost in 2026?](https://miracuves.com/travel-booking#features) pricing breakdown & what's included
+- 📝 [Best Travel Booking Clone Script in 2026](https://miracuves.com/travel-booking#features) features, pricing & launch guide
+- 🧠 [Multi-Modal Booking Is the New Travel Stack](https://miracuves.com/travel-booking#features) hotels + flights + experiences in one cart
+- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/travel-booking#faq) every claim we make, verified
+- 💻 [Travel Booking Clone — Technical Stack](https://miracuves.com/travel-booking#techstack) languages, databases, infra, payments, hosting
+- 🔄 [Travel Booking Clone — How It Works / User Flow](https://miracuves.com/travel-booking#flow) step-by-step product walkthrough
 
 ## 🏢 About Miracuves
 
@@ -95,7 +97,7 @@ Custom travel platforms run $80k–$500k and 6–12 months. A proven white-label
 
 ### ⚠️ Note on This Repository
 
-This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/travel-booking/#included). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
+This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/travel-booking/#features). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
 
 *Keywords: travel booking clone, travel booking clone script, travel booking, OTA platform, hotel booking, flight booking, white label travel, Flutter travel app, Node.js travel platform*
 
@@ -106,9 +108,9 @@ This repository is a product overview. The full source code is delivered to clie
 TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
 ══════════════════════════════════════════════════
 {APP_NAME}        Travel Booking Clone
-{MX_NAME}         MXBooking
+{MX_NAME}         mxtravel
 {CATEGORY}        Travel & Booking Marketplace Platform
-{DEMO_WEB}        mxbooking.mimeld.com
+{DEMO_WEB}        mxtravel.mimeld.com
 {PRICE}           $2,899
 {SLUG}            travel-booking
 {SOLUTION_URL}    https://miracuves.com/travel-booking/
